@@ -1,0 +1,173 @@
+*{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+.navbar{
+    height: 63px;
+    background-color: rgb(0, 8, 15);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.nav-logo{
+    height: 60px;
+    width: 110px;
+}
+.logo{
+    background-image: url(https://ts4.mm.bing.net/th?id=OIP.4sQ-nxdLA6-bkRMNpGYaSAHaEk&pid=15.1);
+    background-size: cover;
+    height: 55px;
+    width: 100%;
+}
+.border{
+    border: 1.5px solid transparent;
+    border-radius: 3px;
+}
+.border:hover{
+    border: 1.5px solid white;
+    border-radius: 3px;
+}
+.add-icon{
+    display: flex;
+}
+
+.add-first{
+    color: #cccccc;
+    font-size: 0.8rem;
+    margin-left: 15px;
+}
+.add-second{
+    font-size: 1rem;
+        align-items: center;
+         margin-left: 2px;
+}
+
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #febd68;
+    width: 560px;
+    height: 42px;
+    border-radius: 5px;
+}
+.nav-search:active{
+    border: 2px solid #febd68
+}
+.search-select{
+    background-color: #f3f3f3;
+    width: 60px;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border: none;
+}
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+.search-icon{
+    width: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    color: rgb(0, 8, 15);
+}
+.country-lang{
+    display: flex;
+}
+.country-logo{
+    background-image: url(https://th.bing.com/th/id/OIP.7tWL0whMwpOv3Yn0Q3JJAwHaD9?w=288&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3) ;
+    background-size: cover;
+    height: 15px;
+    width: 23px;
+}
+.lang{
+    background-color: rgb(0, 8, 15);
+    color: white;
+    border: none;
+}
+span{
+    font-size: 0.75rem;
+}
+.nav-second{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+.nav-cart{
+    display: flex;
+}
+.nav-cart i{
+    font-size: 20px;
+}
+.panel{
+    background-color: #222f3d;
+    height: 39px;
+    display: flex;
+    color: #ffffff;
+    align-items: center;
+    justify-content:space-around;
+}
+.panel-ops p {
+    display:inline;
+    margin-left:15px;
+}
+.panel-ops{
+    font-size: 0.85rem;
+    font-weight:549;
+    width: 90%
+}
+
+.hero-section{
+    background-image: url(https://m.media-amazon.com/images/I/61Yx5-N155L._SX3000_.jpg);
+    background-size: cover;
+    height: 270px;
+}
+
+.shop-section{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    height: 1400px;
+}
+.box{
+    height: 400px;
+    width :30%;
+    background-color: white;
+    padding : 20px 0px 15px;
+    margin-top: 15px;
+}
+.box-img{
+    height: 300px;
+    background-size: cover;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box-content p{
+    color: #007185;
+    margin-left: 0.5rem;
+}
+footer{
+    margin-top: 30px;
+}
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.foot-panel2{
+    background-color: #222f3d;
+    
+}
